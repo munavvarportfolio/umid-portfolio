@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    transition: 0.4s;
+}
+
+header {
+    background: linear-gradient(135deg, #0756a8, #1688df);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    animation: fadeIn 1s;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+nav {
+    background: #fff;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+nav a {
+    color: #0756a8;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #1688df;
+}
+
+section {
+    background: white;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+    animation: fadeIn 1s;
+}
+
+section h2 {
+    color: #0756a8;
+    margin-bottom: 15px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+body.dark {
+    background: #17202b;
+    color: white;
+}
+
+body.dark nav,
+body.dark section {
+    background: #263445;
+    color: white;
+}
+
+body.dark nav a,
+body.dark section h2 {
+    color: #7dbbff;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        margin: 15px;
+    }
+}
